@@ -56,3 +56,5 @@ __all__ = [
     "scientific",
     "thousands_separator",
 ]
+def custom_badge(label: str, tag: str = "WSB") -> str:
+    return f"[{tag.upper()}] {label.strip()}"
